@@ -1,0 +1,9 @@
+dm-drogerie markt
+Filiale 1287
+03.11.2026 10:15
+Zahnpasta        1,95
+Shampoo          3,45
+Spuelmittel      0,95
+Gesamt EUR       6,35
+Bar             10,00
+Rueckgeld        3,65
