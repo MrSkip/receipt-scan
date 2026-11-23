@@ -1,6 +1,6 @@
 {
   "name": "receipt-scan",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "bin": {
@@ -9,6 +9,9 @@
   "scripts": {
     "build": "tsc -p .",
     "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^3.24.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
