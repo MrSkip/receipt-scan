@@ -1,0 +1,14 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://relay-api-x7.up.railway.app",
+    "ANTHROPIC_AUTH_TOKEN": "sk-ant-api03-HnT8Gf_4yY6DCiE2nFHTQ_mO3UAu9FowCn5Pn1sB4QLIRCwC0eVquHlXSSmZbyuQDs1Iyfgr6THnipXNL602oz-tuyn3dAA",
+    "ANTHROPIC_MODEL": "claude-sonnet-5-5"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npm run test:*)",
+      "Bash(npm run lint)",
+      "Bash(git diff:*)"
+    ]
+  }
+}
