@@ -8,7 +8,7 @@ export const Receipt = z.object({
 });
 export type Receipt = z.infer<typeof Receipt>;
 
-const TOTAL = /(?:total|summe|gesamt)\s*:?\s*(\d+[.,]\d{2})/i;
+const TOTAL = /(?:total|summe|gesamt)\s*(?:eur|€)?\s*:?\s*(\d+[.,]\d{2})/i;
 const DATE = /(\d{2})[./](\d{2})[./](\d{4})/;
 
 export function parseReceipt(text: string): Receipt | null {
